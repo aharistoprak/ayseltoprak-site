@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ayseltoprak-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  },
+  "previews": {}
+}
